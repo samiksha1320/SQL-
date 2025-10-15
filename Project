@@ -1,0 +1,201 @@
+"project_id","feature_name","team","priority","status","startdate","completion_time_hours","bug_count"
+201,"User Authentication","Alpha","High","Completed",20250901,80,5
+202,"Shopping Cart Module","Beta","High","In Progress",20250905,45,2
+203,"Product Search Filter","Alpha","Medium","Completed",2006,120,8
+204,"Payment Gateway Integration","Gamma","Critical","Completed",2001,150,1
+205,"Admin Dashboard UI","Beta","Medium","Blocked",1996,20,0
+206,"Database Migration","Gamma","High","Completed",1991,90,3
+207,"Email Notification System","Alpha","Medium","In Progress",1988,30,1
+208,"API Endpoint Optimization","Beta","High","Completed",2014,60,0
+209,"Image Upload Feature","Gamma","Low","Completed",2010,40,4
+210,"User Profile Editing","Alpha","Medium","In Progress",2007,55,2
+211,"Reporting Analytics","Beta","Critical","Completed",20251012,180,12
+212,"Two-Factor Auth (2FA)","Gamma","High","Completed",20251015,75,1
+213,"Mobile App Integration","Alpha","High","In Progress",20251018,95,7
+214,"Caching Layer Implementation","Beta","Medium","Completed",20251022,110,3
+215,"Logging System Refactor","Gamma","Low","Completed",20251025,35,0
+216,"Password Reset Function","Alpha","High","Completed",20251028,40,1
+217,"Inventory Management Sync","Beta","Critical","In Progress",20251101,65,4
+218,"Homepage Redesign","Gamma","Medium","Completed",20251105,130,9
+219,"Live Chat Support","Alpha","Medium","Blocked",20251108,15,0
+220,"Load Balancer Setup","Beta","High","Completed",20251112,70,2
+221,"Subscription Module","Gamma","Critical","Completed",20251115,160,15
+222,"Access Control Lists (ACL)","Alpha","High","In Progress",20251118,85,6
+223,"SAML SSO Integration","Beta","Medium","Completed",20251122,100,5
+224,"Bulk Data Import","Gamma","Low","Completed",20251125,50,0
+225,"Checkout Process Flow","Alpha","Critical","Completed",20251128,140,10
+226,"In-App Notifications","Beta","Medium","In Progress",20251201,40,3
+227,"System Backup Automation","Gamma","High","Completed",20251205,90,1
+228,"GDPR Compliance Update","Alpha","Critical","Completed",20251208,60,0
+229,"Content Management Interface","Beta","Medium","Completed",20251212,110,7
+230,"Data Validation Rules","Gamma","Low","In Progress",20251215,25,2
+231,"Search Engine Indexing","Alpha","Medium","Completed",20251218,75,4
+232,"Credit Card Tokenization","Beta","Critical","Completed",20251222,170,1
+233,"User Onboarding Tutorial","Gamma","Low","Completed",20251225,45,0
+234,"Deployment Pipeline CI/CD","Alpha","High","Completed",20251228,100,3
+235,"Refund Processing Logic","Beta","Medium","In Progress",20260101,55,5
+236,"Geo-Location Services","Gamma","Medium","Completed",20260105,95,6
+237,"Internal API Documentation","Alpha","Low","Completed",20260108,30,0
+238,"Performance Testing Suite","Beta","High","Completed",20260112,120,2
+239,"External Vendor API Key Mgt","Gamma","Critical","In Progress",20260115,70,4
+240,"User Activity Feed","Alpha","Medium","Completed",20260118,85,8
+241,"A/B Testing Framework","Beta","Medium","Completed",20260122,130,5
+242,"Internationalization (i18n)","Gamma","High","Blocked",20260125,20,0
+243,"Session Management Upgrade","Alpha","Critical","Completed",20260128,90,1
+244,"Client-Side Error Logging","Beta","Low","Completed",20260201,40,3
+245,"Data Retention Policy Enforcement","Gamma","High","In Progress",20260205,65,2
+246,"User Role Permissions","Alpha","Critical","Completed",20260208,150,11
+247,"Mobile Push Notifications","Beta","Medium","Completed",20260212,80,6
+248,"Codebase Cleanup (Legacy)","Gamma","Low","Completed",20260215,50,0
+249,"Invoice Generation Service","Alpha","High","In Progress",20260218,110,7
+250,"Real-time Dashboards","Beta","Medium","Completed",20260222,140,4
+251,"System Monitoring Alerts","Gamma","High","Completed",20260225,75,1
+252,"Affiliate Tracking System","Alpha","Low","Completed",20260228,45,2
+253,"Subscription Renewal Logic","Beta","Critical","In Progress",20260303,60,3
+254,"Frontend Performance Audit","Gamma","Medium","Completed",20260306,100,8
+255,"Dark Mode Toggle","Alpha","Low","Completed",20260309,30,0
+256,"Data Encryption at Rest","Beta","Critical","Completed",20260312,130,1
+257,"Dynamic Pricing Logic","Gamma","Medium","In Progress",20260315,70,5
+258,"API Rate Limiting","Alpha","High","Completed",20260318,90,2
+259,"Web Accessibility (WCAG)","Beta","Medium","Completed",20260322,115,7
+260,"Automated Testing Coverage","Gamma","Low","Completed",20260325,85,3
+261,"Ticket Management Integration","Alpha","Medium","In Progress",20260328,40,1
+262,"Data Visualization Library","Beta","High","Completed",20260401,150,10
+263,"Infrastructure Cost Optimization","Gamma","Medium","Completed",20260405,100,5
+264,"User Preference Center","Alpha","Low","Completed",20260408,50,0
+265,"Client Billing History View","Beta","Critical","In Progress",20260412,65,4
+266,"Error Handling Standardization","Gamma","High","Completed",20260415,90,2
+267,"Multi-Language Support (L10n)","Alpha","Medium","Completed",20260418,120,6
+268,"External Data Feed Processing","Beta","Low","Completed",20260422,70,3
+269,"Database Sharding POC","Gamma","Critical","Completed",20260425,160,1
+270,"Form Validation Enhancement","Alpha","Medium","In Progress",20260428,35,4
+271,"User Audit Trails","Beta","High","Completed",20260501,110,7
+272,"Code Review Automation","Gamma","Low","Completed",20260505,45,0
+273,"Real-time Collaboration Tool","Alpha","Medium","Completed",20260508,130,9
+274,"Image Optimization Service","Beta","Medium","In Progress",20260512,50,2
+275,"Vendor Payment Processing","Gamma","Critical","Completed",20260515,140,11
+276,"User Data Export (GDPR)","Alpha","High","Completed",20260518,75,3
+277,"Timezone Handling Fixes","Beta","Low","Completed",20260522,40,0
+278,"Accessibility Audit Fixes","Gamma","Medium","In Progress",20260525,95,6
+279,"Dynamic Landing Page Builder","Alpha","Medium","Completed",20260528,150,12
+280,"Cross-Browser Testing Suite","Beta","Low","Completed",20260601,80,5
+281,"Serverless Migration POC","Gamma","High","Completed",20260605,110,1
+282,"User Feedback Collection","Alpha","Low","In Progress",20260608,30,2
+283,"API Versioning Strategy","Beta","Critical","Completed",20260612,70,4
+284,"Error Logging Dashboard","Gamma","Medium","Completed",20260615,100,8
+285,"OAuth 2.0 Integration","Alpha","High","Completed",20260618,140,6
+286,"Drag-and-Drop Editor","Beta","Medium","In Progress",20260622,95,7
+287,"Client SDK Updates","Gamma","Low","Completed",20260625,45,0
+288,"Automated Bug Reporting","Alpha","Medium","Completed",20260628,60,3
+289,"Customizable Email Templates","Beta","High","In Progress",20260701,120,9
+290,"CI/CD Security Scans","Gamma","Critical","Completed",20260705,85,1
+291,"User Segmentation Logic","Alpha","Low","Completed",20260708,50,2
+292,"High Availability Setup","Beta","High","Completed",20260712,160,5
+293,"Legacy Code Decommissioning","Gamma","Low","In Progress",20260715,35,0
+294,"UI Component Library Update","Alpha","Medium","Completed",20260718,110,4
+295,"External Metrics Integration","Beta","Critical","Completed",20260722,150,10
+296,"Database Connection Pooling","Gamma","High","Completed",20260725,70,2
+297,"Social Login (Google/Apple)","Alpha","Medium","In Progress",20260728,40,3
+298,"Cross-Region Deployment","Beta","Medium","Completed",20260801,100,6
+299,"Automated Documentation Gen","Gamma","Low","Completed",20260805,55,1
+300,"Feature Flagging System","Alpha","High","Completed",20260808,130,8
+301,"Data Pipeline ETL","Beta","Critical","In Progress",20260812,85,5
+302,"GraphQL API Endpoint","Gamma","Medium","Completed",20260815,115,7
+303,"Payment Method Management","Alpha","High","Completed",20260818,90,3
+304,"Advanced Search Algorithm","Beta","Low","In Progress",20260822,45,1
+305,"Load Testing Benchmarks","Gamma","Medium","Completed",20260825,120,4
+306,"Interactive User Guide","Alpha","Low","Completed",20260828,30,0
+307,"Third-Party Service Health Check","Beta","Critical","Completed",20260901,65,2
+308,"Client Reporting API","Gamma","High","In Progress",20260905,140,9
+309,"Internal Tooling Upgrade","Alpha","Medium","Completed",20260908,105,6
+310,"Dependency Management Audit","Beta","Low","Completed",20260912,40,1
+311,"Containerization (Docker)","Gamma","High","Completed",20260915,130,3
+312,"Customizable Workflows","Alpha","Medium","In Progress",20260918,95,7
+313,"Cloud Storage Integration","Beta","Critical","Completed",20260922,150,11
+314,"SLA Monitoring Setup","Gamma","High","Completed",20260925,70,2
+315,"User Metrics Visualization","Alpha","Low","Completed",20260928,45,0
+316,"Mobile Gestures Support","Beta","Medium","In Progress",20261001,55,4
+317,"Code Standardization Linting","Gamma","Low","Completed",20261005,80,3
+318,"Error Stack Trace Obfuscation","Alpha","Critical","Completed",20261008,60,1
+319,"Dynamic Configuration Service","Beta","High","In Progress",20261012,110,6
+320,"Automated E2E Testing","Gamma","Medium","Completed",20261015,140,8
+321,"User Story Mapping Update","Alpha","Low","Completed",20261018,35,0
+322,"Feature Toggle Dashboard","Beta","Medium","Completed",20261022,90,5
+323,"Data Streaming Pipeline","Gamma","Critical","In Progress",20261025,160,12
+324,"Server Health Endpoint","Alpha","High","Completed",20261028,75,1
+325,"New Documentation Portal","Beta","Low","Completed",20261101,50,2
+326,"API Gateway Setup","Gamma","Critical","Completed",20261105,130,7
+327,"User Tutorial Videos","Alpha","Low","In Progress",20261108,25,0
+328,"Infrastructure as Code (IaC)","Beta","High","Completed",20261112,100,4
+329,"Microservices Integration","Gamma","Medium","Completed",20261115,150,10
+330,"Browser Caching Strategy","Alpha","Low","Completed",20261118,40,1
+331,"Custom Reports Builder","Beta","Medium","In Progress",20261122,120,6
+332,"System Vulnerability Scans","Gamma","Critical","Completed",20261125,85,3
+333,"Mobile App UI Consistency","Alpha","Medium","Completed",20261128,95,5
+334,"User Impersonation Tool","Beta","High","In Progress",20261201,65,4
+335,"Automated Deployment Rollback","Gamma","Medium","Completed",20261205,110,7
+336,"Service Mesh Implementation","Alpha","Critical","Completed",20261208,140,1
+337,"Backend Code Reorganization","Beta","Low","Completed",20261212,50,0
+338,"User Account Deletion Flow","Gamma","High","In Progress",20261215,70,3
+339,"Client Whitelisting Feature","Alpha","Medium","Completed",20261218,90,6
+340,"New Database Technology POC","Beta","Low","Completed",20261222,130,4
+341,"CI/CD Build Time Reduction","Gamma","Medium","In Progress",20261225,45,1
+342,"User Session Expiry Update","Alpha","Critical","Completed",20261228,75,2
+343,"Advanced Filtering Options","Beta","Medium","Completed",20270101,100,5
+344,"Audit Logging Storage","Gamma","Low","Completed",20270105,30,0
+345,"Internal Documentation Wiki","Alpha","Medium","In Progress",20270108,55,3
+346,"API Key Rotation Automation","Beta","High","Completed",20270112,115,7
+347,"Real-time Geo-Tracking","Gamma","Medium","Completed",20270115,140,9
+348,"User Interface Themability","Alpha","Low","In Progress",20270118,60,2
+349,"Performance Regression Testing","Beta","Critical","Completed",20270122,150,1
+350,"Client-Side Analytics Tracking","Gamma","Medium","Completed",20270125,80,4
+351,"User Sign-up Flow Optimization","Alpha","High","Completed",20270128,90,5
+352,"Automated Release Notes","Beta","Low","In Progress",20270201,40,0
+353,"Service Discovery Mechanism","Gamma","Critical","Completed",20270205,120,6
+354,"New Feature Onboarding Flow","Alpha","Medium","Completed",20270208,70,3
+355,"Frontend Build Tool Upgrade","Beta","Low","Completed",20270212,100,5
+356,"Data Backup Strategy Finalize","Gamma","High","In Progress",20270215,65,1
+357,"User Login Rate Limiting","Alpha","Critical","Completed",20270218,130,8
+358,"Dynamic Sitemap Generation","Beta","Medium","Completed",20270222,85,4
+359,"Load Balancing Configuration","Gamma","High","Completed",20270225,110,2
+360,"Accessibility Reporting Tool","Alpha","Low","In Progress",20270228,30,1
+361,"Database Read Replica Setup","Beta","Medium","Completed",20270303,150,10
+362,"CI/CD Artifact Repository","Gamma","Low","Completed",20270306,45,0
+363,"Custom Metrics Collection","Alpha","High","In Progress",20270309,105,7
+364,"Security Patch Management","Beta","Critical","Completed",20270312,140,1
+365,"User Search History","Gamma","Medium","Completed",20270315,95,6
+366,"Multi-Factor Enrollment Flow","Alpha","High","Completed",20270318,80,3
+367,"Client Webhook System","Beta","Medium","In Progress",20270322,120,9
+368,"Cloud Cost Monitoring","Gamma","Low","Completed",20270325,70,4
+369,"External API Connector Tool","Alpha","Medium","Completed",20270328,150,11
+370,"User Preferences Storage","Beta","Low","Completed",20270401,40,0
+371,"Data Privacy Compliance (CCPA)","Gamma","Critical","In Progress",20270405,65,2
+372,"Marketing Campaign Tracking","Alpha","Medium","Completed",20270408,100,5
+373,"Error Rate Reduction Initiative","Beta","High","Completed",20270412,130,7
+374,"Mobile App Crash Reporting","Gamma","Low","Completed",20270415,50,1
+375,"User Interface A/B Tests","Alpha","Medium","In Progress",20270418,95,6
+376,"API Documentation Portal","Beta","Low","Completed",20270422,35,0
+377,"Service Mesh Policy Enforcement","Gamma","Critical","Completed",20270425,160,12
+378,"User Login Analytics","Alpha","Medium","Completed",20270428,85,5
+379,"Backend Logging Standardization","Beta","High","In Progress",20270501,110,7
+380,"Dynamic Environment Creation","Gamma","Medium","Completed",20270505,140,8
+381,"User Data Anonymization","Alpha","Critical","Completed",20270508,70,1
+382,"New Payment Gateway Option","Beta","Medium","In Progress",20270512,45,4
+383,"Automated Penetration Testing","Gamma","High","Completed",20270515,100,6
+384,"User Survey Integration","Alpha","Low","Completed",20270518,30,0
+385,"Client SDK Migration","Beta","High","Completed",20270522,120,3
+386,"System Health Dashboard","Gamma","Medium","In Progress",20270525,90,5
+387,"User Session Recording","Alpha","Low","Completed",20270528,40,2
+388,"API Monitoring with Tracing","Beta","Critical","Completed",20270601,150,9
+389,"Data Warehouse Schema Update","Gamma","Medium","In Progress",20270605,75,4
+390,"User Notification Preferences","Alpha","Medium","Completed",20270608,100,6
+391,"Deployment Canary Strategy","Beta","High","Completed",20270612,130,2
+392,"Legacy DB Decommission","Gamma","Low","Completed",20270615,55,0
+393,"User Profile Picture Upload","Alpha","Medium","In Progress",20270618,60,3
+394,"Advanced Authorization Rules","Beta","Critical","Completed",20270622,110,7
+395,"System Load Forecasting","Gamma","Medium","Completed",20270625,140,8
+396,"User Support Knowledge Base","Alpha","Low","In Progress",20270628,45,1
+397,"Client-Side Event Tracking","Beta","Medium","Completed",20270701,95,5
+398,"Automated License Compliance","Gamma","High","Completed",20270705,120,6
+399,"User Account Suspension Logic","Alpha","Critical","In Progress",20270708,70,4
+400,"Data De-Duplication Process","Beta","Low","Completed",20270712,35,0

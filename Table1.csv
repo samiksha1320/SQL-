@@ -1,0 +1,201 @@
+"order_id","customer_name","product_category","product_name","quantity","unit_price","order_date","total_sales"
+1001,"Alice Johnson","Electronics","Wireless Headphones",2,76,45901,152
+1003,"Charlie Brown","Home Goods","Ceramic Mug Set",1,24,45902,25
+1004,"Diana Prince","Books","Sci-Fi Novel",3,14,45902,42
+1005,"Ethan Hunt","Electronics","Portable Charger",1,35,45903,36
+1006,"Fiona Glen","Apparel","Women's Scarf",4,1275,45903,51
+1007,"George Costanza","Home Goods","LED Desk Lamp",2,49,45904,99
+1008,"Hannah Baker","Books","Cook Book",1,29,45904,299
+1009,"Ike Turner","Electronics","Smart Watch",1,199,45905,199
+1010,"Jasmine Star","Apparel","Running Shoes",1,85,45905,85
+1011,"Kyle Reese","Home Goods","Picture Frame",6,95,45906,57
+1012,"Lana Del","Books","History Textbook",2,4599,45906,9198
+1013,"Mike Ross","Electronics","Laptop Stand",3,22,45907,66
+1014,"Nora Jones","Apparel","Denim Jeans",2,55,45907,110
+1015,"Oliver Queen","Home Goods","Bath Towel Set",1,3999,45908,3999
+1016,"Penny Hofstadter","Books","Children's Book",7,85,45908,595
+1017,"Quincy Adams","Electronics","Gaming Mouse",1,5995,45909,5995
+1018,"Rachel Green","Apparel","Winter Coat",1,120,45909,120
+1019,"Steve Rogers","Home Goods","Coffee Maker",1,7999,45910,7999
+1020,"Tina Fey","Books","Biography",4,1525,45910,61
+1021,"Victor Von Doom","Apparel","Leather Wallet",3,2999,202,8997
+1022,"Wanda Maximoff","Electronics","E-Reader Tablet",1,129,205,129
+1023,"Xavier Gens","Home Goods","Scented Candles",5,99,2022,4495
+1024,"Yolanda Foster","Books","Travel Guide",2,185,20,37
+1025,"Zack Morris","Electronics","USB-C Cable",10,799,213,7999
+1026,"Amelia Pond","Apparel","Summer Dress",1,4999,2013,4999
+1027,"Ben Wyatt","Home Goods","Water Filter Pitcher",1,32,2014,32
+1028,"Clara Oswald","Books","Fantasy Series",1,165,9814,1695
+1029,"David Tennant","Electronics","Keyboard and Mouse",1,895,2015,895
+1030,"Emma Peel","Apparel","Silk Pajamas",2,65,215,130
+1031,"Frank Castle","Home Goods","Tool Set (Basic)",1,5599,206,5599
+1032,"Grace Kelly","Books","Art History Book",3,25,202,75
+1033,"Henry Pym","Electronics","Security Camera",1,1499,2022,14999
+1034,"Irene Adler","Apparel","High Heels",1,799,207,7909
+1035,"Jack Ryan","Home Goods","Non-Stick Frying Pan",2,285,20,57
+1036,"Karen Page","Books","Thriller Novel",5,1125,218,5625
+1037,"Lex Luthor","Electronics","External Hard Drive",1,699,29,6999
+1038,"Mary Jane","Apparel","Sunglasses",4,15,2029,60
+1039,"Neil deGrasse","Home Goods","Area Rug (Small)",1,95,220,95
+1040,"Olivia Benson","Books","Self-Help Guide",1,2199,220,2189
+1041,"Bob Smith","Apparel","Men\s T-Shirt",5,1999,45901,995
+1042,"Charlie Brown","Home Goods","Ceramic Mug Set",1,24,45902,25
+1043,"Diana Prince","Books","Sci-Fi Novel",3,14,45902,42
+1045,"Ethan Hunt","Electronics","Portable Charger",1,35,45903,36
+1046,"Fiona Glen","Apparel","Women\s Scarf",4,1275,45903,51
+1047,"George Costanza","Home Goods","LED Desk Lamp",2,49,45904,99
+1048,"Hannah Baker","Books","Cook Book",1,29,45904,299
+1049,"Ike Turner","Electronics","Smart Watch",1,199,45905,199
+1050,"Jasmine Star","Apparel","Running Shoes",1,85,45905,85
+1051,"Kyle Reese","Home Goods","Picture Frame",6,95,45906,57
+1052,"Lana Del","Books","History Textbook",2,4599,45906,9198
+1053,"Mike Ross","Electronics","Laptop Stand",3,22,45907,66
+1054,"Nora Jones","Apparel","Denim Jeans",2,55,45907,110
+1055,"Oliver Queen","Home Goods","Bath Towel Set",1,3999,45908,3999
+1056,"Penny Hofstadter","Books","Children\s Book",7,85,45908,595
+1057,"Quincy Adams","Electronics","Gaming Mouse",1,5995,45909,5995
+1058,"Rachel Green","Apparel","Winter Coat",1,120,45909,120
+1059,"Steve Rogers","Home Goods","Coffee Maker",1,7999,45910,7999
+1060,"Tina Fey","Books","Biography",4,1525,45910,61
+1061,"Peter Parker","Electronics","VR Headset",1,299,201,299
+1062,"Scarlett Witch","Apparel","Running Leggings",2,45,5921,90
+1063,"Tony Stark","Home Goods","Espresso Machine",1,350,2022,350
+1064,"Bruce Banner","Books","Science Journal",4,199,222,7996
+1065,"Captain America","Electronics","Action Camera",1,1999,223,19
+1066,"Black Widow","Apparel","Leather Jacket",1,150,223,150
+1067,"Thor Odinson","Home Goods","Patio Furniture Set",1,499,2024,499
+1068,"Loki Laufeyson","Books","Mythology Anthology",2,355,224,71
+1069,"Stephen Strange","Electronics","Noise Cancelling Buds",1,179,225,179
+1070,"Gamora Zen","Apparel","Winter Gloves",6,199,295,894
+1071,"Drax Destroyer","Home Goods","Blender (Heavy Duty)",1,699,2026,6999
+1072,"Rocket Raccoon","Books","Technical Manual",3,28,2025,84
+1073,"Groot","Electronics","Power Bank",5,25,27,125
+1074,"Nebula Titan","Apparel","Dress Socks",10,55,7,55
+1075,"Clint Barton","Home Goods","Grill Tools Set",1,4599,2028,4599
+1076,"Nick Fury","Books","Spy Thriller",1,1399,20228,1399
+1077,"Maria Hill","Electronics","Tablet Stylus",2,1995,229,399
+1078,"Peggy Carter","Apparel","Vintage Brooch",1,32,209,32
+1079,"Sam Wilson","Home Goods","Bird Feeder",3,185,200,555
+1080,"Bucky Barnes","Books","Military History",1,225,2030,225
+1081,"Victor Von Doom","Apparel","Leather Wallet",3,2999,202,8997
+1082,"Wanda Maximoff","Electronics","E-Reader Tablet",1,129,205,129
+1083,"Xavier Gens","Home Goods","Scented Candles",5,99,2022,4495
+1084,"Yolanda Foster","Books","Travel Guide",2,19,20,37
+1085,"Zack Morris","Electronics","USB-C Cable",10,799,213,7999
+1086,"Amelia Pond","Apparel","Summer Dress",1,4999,2013,4999
+1087,"Ben Wyatt","Home Goods","Water Filter Pitcher",1,32,2014,32
+1088,"Clara Oswald","Books","Fantasy Series",1,165,9814,1695
+1089,"David Tennant","Electronics","Keyboard and Mouse",1,895,2015,895
+1090,"Emma Peel","Apparel","Silk Pajamas",2,65,215,130
+1091,"Frank Castle","Home Goods","Tool Set (Basic)",1,5599,206,5599
+1092,"Grace Kelly","Books","Art History Book",3,25,202,75
+1093,"Henry Pym","Electronics","Security Camera",1,1499,2022,14999
+1094,"Irene Adler","Apparel","High Heels",1,799,207,7909
+1095,"Jack Ryan","Home Goods","Non-Stick Frying Pan",2,285,20,57
+1096,"Karen Page","Books","Thriller Novel",5,1125,218,5625
+1097,"Lex Luthor","Electronics","External Hard Drive",1,699,29,6999
+1098,"Mary Jane","Apparel","Sunglasses",4,15,2029,60
+1099,"Neil deGrasse","Home Goods","Area Rug (Small)",1,95,220,95
+2000,"Bob Smith","Apparel","Men\s T-Shirt",5,1999,45901,995
+2001,"Charlie Brown","Home Goods","Ceramic Mug Set",1,24,45902,25
+2002,"Diana Prince","Books","Sci-Fi Novel",3,14,45902,42
+2003,"Ethan Hunt","Electronics","Portable Charger",1,35,45903,36
+2004,"Fiona Glen","Apparel","Women\s Scarf",4,1275,45903,51
+2005,"George Costanza","Home Goods","LED Desk Lamp",2,49,45904,99
+2006,"Hannah Baker","Books","Cook Book",1,29,45904,299
+2007,"Ike Turner","Electronics","Smart Watch",1,199,45905,199
+2008,"Jasmine Star","Apparel","Running Shoes",1,85,45905,85
+2009,"Kyle Reese","Home Goods","Picture Frame",6,95,45906,57
+2010,"Lana Del","Books","History Textbook",2,4599,45906,9198
+2011,"Mike Ross","Electronics","Laptop Stand",3,22,45907,66
+2012,"Nora Jones","Apparel","Denim Jeans",2,55,45907,110
+2013,"Oliver Queen","Home Goods","Bath Towel Set",1,3999,45908,3999
+2014,"Penny Hofstadter","Books","Children\s Book",7,85,45908,595
+2015,"Quincy Adams","Electronics","Gaming Mouse",1,5995,45909,5995
+2016,"Rachel Green","Apparel","Winter Coat",1,120,45909,120
+2017,"Steve Rogers","Home Goods","Coffee Maker",1,7999,45910,7999
+2018,"Tina Fey","Books","Biography",4,1525,45910,61
+2019,"Peter Parker","Electronics","VR Headset",1,299,201,299
+2020,"Scarlett Witch","Apparel","Running Leggings",2,45,5921,90
+2021,"Tony Stark","Home Goods","Espresso Machine",1,350,2022,350
+2022,"Bruce Banner","Books","Science Journal",4,199,222,7996
+2023,"Captain America","Electronics","Action Camera",1,1999,223,19
+2024,"Black Widow","Apparel","Leather Jacket",1,150,223,150
+2025,"Thor Odinson","Home Goods","Patio Furniture Set",1,499,2024,499
+2026,"Loki Laufeyson","Books","Mythology Anthology",2,355,224,71
+2027,"Stephen Strange","Electronics","Noise Cancelling Buds",1,179,225,179
+2028,"Gamora Zen","Apparel","Winter Gloves",6,199,295,894
+2029,"Drax Destroyer","Home Goods","Blender (Heavy Duty)",1,699,2026,6999
+2030,"Rocket Raccoon","Books","Technical Manual",3,28,2025,84
+2031,"Groot","Electronics","Power Bank",5,25,27,125
+2032,"Nebula Titan","Apparel","Dress Socks",10,55,7,55
+2033,"Clint Barton","Home Goods","Grill Tools Set",1,4599,2028,4599
+2034,"Nick Fury","Books","Spy Thriller",1,1399,20228,1399
+2035,"Maria Hill","Electronics","Tablet Stylus",2,1995,229,399
+2036,"Peggy Carter","Apparel","Vintage Brooch",1,32,209,32
+2037,"Sam Wilson","Home Goods","Bird Feeder",3,185,200,555
+2038,"Bucky Barnes","Books","Military History",1,225,2030,225
+2039,"Hank Pym","Electronics","Drone (Beginner)",1,99,20251,99
+2040,"Janet van Dyne","Apparel","Raincoat (Stylish)",1,75,101,75
+2041,"Scott Lang","Home Goods","Portable Heater",1,4299,202,4299
+2042,"Hope van Dyne","Books","Business Strategy",2,245,902,49
+2043,"T Challa","Electronics","Bluetooth Speaker",3,5999,2003,17997
+2044,"Shuri","Apparel","Tech T-Shirt",5,18,203,90
+2045,"Okoye","Home Goods","Woven Basket Set",2,3495,20204,6989
+2046,"M\Baku","Books","African History",1,3999,204,3999
+2047,"Vision","Electronics","Smart Light Bulbs",4,1525,905,61
+2048,"Maria Rambeau","Apparel","Aviator Sunglasses",1,2999,2005,2999
+2049,"Carol Danvers","Home Goods","Travel Pillow",6,12,20672,7890
+2050,"Goose the Cat","Books","Pet Care Guide",1,1495,2025,1495
+2051,"Deadpool","Electronics","Wireless Earbuds",2,499,6588,998
+2052,"Cable","Apparel","Tactical Backpack",1,85,707,85
+2053,"Domino","Home Goods","Board Game",1,355,2008,355
+2054,"Negasonic","Books","Graphic Novel",3,175,20208,525
+2055,"Professor X","Electronics","Digital Voice Recorder",1,6499,202509,6499
+2056,"Jean Grey","Apparel","Wool Sweater",2,49,2029,98
+2057,"Wolverine","Home Goods","Outdoor Grill Cover",1,2795,20210,2795
+2058,"Storm","Books","Poetry Collection",4,105,200,42
+2059,"Magneto","Electronics","Magnetic Charging Pad",2,39,201,78
+2060,"Mystique","Apparel","Costume Gloves",1,225,20251,225
+2061,"Beast","Home Goods","Ergonomic Office Chair",1,18999,202512,18999
+2062,"Iceman","Books","Physics Textbook",1,55,20252,55
+2063,"Angel","Electronics","Portable Projector",1,11995,2013,11995
+2064,"Rogue","Apparel","Oversized Hoodie",3,399,23,1197
+2065,"Gambit","Home Goods","Deck of Cards",5,999,2014,4995
+2066,"Kitty Pryde","Books","Programming Manual",2,45,20214,90
+2067,"Colossus","Electronics","Rugged Phone Case",4,1999,25,7996
+2068,"Jubilee","Apparel","Light-Up Sneakers",1,70,20215,70
+2069,"Cyclops","Home Goods","Safety Goggles",2,115,2026,23
+2070,"Bishop","Books","Post-Apocalyptic Novel",3,16,206,48
+2071,"Forge","Electronics","Soldering Iron Kit",1,495,207,495
+2072,"Psylocke","Apparel","Yoga Mat",1,2999,2017,2999
+2073,"Sunspot","Home Goods","Fire Pit (Small)",1,125,202,125
+2074,"Warpath","Books","Wilderness Survival",1,795,2028,2795
+2075,"Cable (Older)","Electronics","Satellite Phone",1,450,202519,450
+2076,"Siryn","Apparel","Headphones Beanie",2,34,20219,68
+2077,"Banshee","Home Goods","Soundproof Panels",4,1599,2020,6396
+2078,"Madrox","Books","Self-Replication Guide",1,1825,202520,1851081
+2079,"Jessica Jones","Electronics","Digital Camera",1,249,201,249
+2080,"Luke Cage","Apparel","Heavy Duty Boots",1,95,202,95
+2081,"Danny Rand","Home Goods","Bonsai Tree Kit",1,359,2022,3599
+2082,"Colleen Wing","Books","Martial Arts Manual",2,175,202,35
+2083,"Misty Knight","Electronics","Bluetooth Tracker",3,2999,2025,8997
+2084,"Punisher","Apparel","Camouflage Hat",5,11,20253,55
+2085,"Elektra Natchios","Home Goods","Throw Blanket (Silk)",1,4995,202524,4995
+2086,"Daredevil","Books","Law Reference Book",1,3999,2024,3999
+2087,"Kingpin","Electronics","Secure Router",1,180,20225,180
+2089,"Bullseye","Apparel","Leather Belt",2,245,2025,49
+2090,"Kilgrave","Home Goods","Noise Machine",1,55,202526,55
+2091,"Vulture","Books","Aerospace Engineering",1,65,206,6599
+2092,"Shocker","Electronics","Vibrating Alarm Clock",1,32,20227,32
+2093,"Rhino","Apparel","Extra Large Hoodie",1,459,20257,459
+2094,"Green Goblin","Home Goods","Pumpkin Carving Kit",3,1999,20228,5997
+2095,"Doctor Octopus","Books","Mechanical Guide",1,75,20258,75
+2096,"Sandman","Electronics","Desktop Humidifier",1,295,29,2795
+2097,"Kraven","Apparel","Safari Vest",1,62,2029,62
+2098,"Mysterio","Home Goods","Smoke Machine",2,499,20230,9998
+2099,"Electro","Books","Electrical Theory",1,4825,202530,4825
+3000,"Misty Knight","Electronics","Bluetooth Tracker",3,2999,20223,8992
+3001,"Green Goblin","Home Goods","Pumpkin Carving Kit",3,1999,20228,5997
+3002,"Doctor Octopus","Books","Mechanical Guide",1,75,20258,75
+3003,"Sandman","Electronics","Desktop Humidifier",1,295,29,2795
